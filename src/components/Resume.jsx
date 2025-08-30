@@ -66,13 +66,13 @@ const Resume = ({ onEdit, formData }) => {
         const getPosition = (value) => value['position'] ?? 'N/A';
         const getResponsibilities = (value) => value['responsibilities'] ?? '';
         const hasValidWorkExp = Object.values(workDetails).some((entry) => {
-        return (
-            entry['companyName'] ||
-            entry['position'] ||
-            entry['responsibilities'] ||
-            entry['from'] ||
-            entry['to']
-        )
+            return (
+                entry['companyName'] ||
+                entry['position'] ||
+                entry['responsibilities'] ||
+                entry['from'] ||
+                entry['to']
+            )
         });
         if (!hasValidWorkExp) return null;
 

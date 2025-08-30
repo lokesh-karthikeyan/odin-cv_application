@@ -1,0 +1,19 @@
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    padding: 1em;
+    text-align: start;
+}
+
+.inputField {
+    padding: 0.2em 0.5em;
+    font-size: inherit;
+    border-radius: 0.2em;
+    background: var(--bg-pink);
+    border: 2px solid var(--fg-blue);
+}
+
+.inputField:focus {
+    outline-color: var(--fg-blue);
+}

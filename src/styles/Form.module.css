@@ -1,0 +1,54 @@
+.cvApplicationForm {
+    font-size: var(--fs-large);
+    font-weight: bold;
+}
+
+.fieldWrapper {
+    display: flex;
+    flex-direction: column;
+    padding-inline: 0.8em;
+}
+
+.divider {
+    padding: 0.01em;
+    border-radius: 1em;
+    width: 90%;
+    border: solid 1px var(--fg-blue);
+    background: var(--fg-blue);
+}
+
+.buttonWrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.buttonElem {
+    min-width: 2ch;
+    padding: 0.8em 1.5em;
+    background: var(--fg-blue);
+    color: var(--bg-pink);
+    font-size: var(--fs-medium);
+    font-weight: bold;
+    border: solid 2px var(--bg-pink);
+    cursor: pointer;
+}
+
+.add {
+    border-radius: 1em 0 0 1em;
+}
+
+.remove {
+    border-radius: 0 1em 1em 0;
+}
+
+.listWrapper {
+    font-size: var(--fs-medium);
+    color: var(--fg-dark-maroon);
+    font-weight: bold;
+    font-style: italic;
+    text-align: left;
+}
+
+.listWrapper li:not(:last-child) {
+    padding-bottom: 0.5em;
+}
