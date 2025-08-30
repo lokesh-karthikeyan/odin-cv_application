@@ -6,16 +6,16 @@ import GeneralForm from './GeneralForm';
 import EducationForm from './EducationForm';
 import WorkForm from './WorkForm';
 
-function Tile({ onSubmit }) {
+function Tile({ onSubmit, form }) {
     const tabs = ['general', 'education', 'work']
     const [activeTab, setActiveTab] = useState('general')
     const activeIndex = tabs.indexOf(activeTab)
-    const formElements = {
+    const defaultForm = {
         general: { name: '', email: '', phoneNumber: '' },
         education: { "1": { instituteName: '', subject: '', completionDate: '' }, },
         work: { "1": { companyName: '', position: '', responsibilities: '', from: '', to: '' }, }
     }
-    const [formData, setFormData] = useState(formElements);
+    const [formData, setFormData] = useState(form && Object.keys(form).length ? form : defaultForm);
     const [errors, setErrors] = useState([]);
     let isSubmitClicked = false;
 

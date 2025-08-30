@@ -21,7 +21,7 @@ function App() {
         return (
             <>
                 <Header></Header>
-                <Tile onSubmit={handleFormSubmit}></Tile>
+                <Tile onSubmit={handleFormSubmit} form={formData}></Tile>
             </>
         )
     }
