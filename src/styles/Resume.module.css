@@ -1,0 +1,54 @@
+.resumeView {
+    background: var(--bg-pink);
+    min-height: 100vh;
+}
+
+.sectionWrapper {
+    font-size: var(--fs-xl);
+    text-align: left;
+    padding: 1em 1em 0 1em;
+}
+
+.headerText {
+    font-weight: 900;
+}
+
+.divider {
+    padding: 0.05em 0;
+    background: var(--fg-black);
+    width: 98%;
+    display: inline-block;
+}
+
+.headerTextWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.editBtn {
+    background: var(--fg-blue);
+    color: var(--bg-pink);
+    padding: 0.8em;
+    cursor: pointer;
+    font-size: var(--fs-medium);
+    border: none;
+    border-radius: 1em;
+}
+
+.educationDetailsWrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.textRight {
+    text-align: right;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.companyNameWrapper {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
