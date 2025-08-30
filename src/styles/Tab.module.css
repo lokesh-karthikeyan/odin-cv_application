@@ -1,0 +1,19 @@
+.tab {
+    min-width: calc(10ch + 4em);
+    padding: 1em 0;
+    text-transform: capitalize;
+    border-radius: 1em;
+    font-weight: bold;
+    font-size: var(--fs-medium);
+    background: var(--bg-light-green);
+    color: var(--fg-black);
+    border: none;
+    transition: background 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+
+.tab.active {
+    background: var(--bg-dark-green);
+    color: var(--bg-pink);
+}
