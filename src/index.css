@@ -1,68 +1,43 @@
+@font-face {
+    font-family: "Nunito";
+    src:
+        url('./assets/fonts/nunito-regular.woff2') format('woff2'),
+        url('./assets/fonts/nunito-regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Nunito";
+    src:
+        url('./assets/fonts/nunito-italic.woff2') format('woff2'),
+        url('./assets/fonts/nunito-italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+}
+
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+    --system-ui:
+        system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --bg-pink: hsl(356.47, 68%, 95.1%);
+    --bg-blue: hsl(218.9, 63.64%, 71.96%);
+    --bg-light-green: hsl(84.67, 40.18%, 56.08%);
+    --bg-dark-green: hsl(121.18, 36.69%, 27.25%);
+    --fg-blue: hsl(230.13, 45.66%, 33.92%);
+    --fg-black: hsl(210, 33.33%, 9.41%);
+    --fg-dark-maroon: hsl(345, 70%, 20%);
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+    --fs-medium: 1.2rem;
+    --fs-large: 1.5rem;
+    --fs-xl: 1.8rem;
 }
 
 body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+    font-family: "Nunito", var(--system-ui);
+    background: var(--bg-pink);
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+body:has(#resumeView) {
+  background: var(--bg-blue);
 }
